@@ -95,6 +95,7 @@ Each session you will be graded based on your participation, including:
 | 10 | 19-01-2027 | Improving the research agent's own code | [Recursive self-improvement of AI research agents](https://arxiv.org/abs/2609.26457) | Shane John Paul Newton |
 | | | **Evaluating self-improvement** | | |
 | 11 | 26-01-2027 | Do self-modifications generalize? | [HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?](https://arxiv.org/abs/2609.01437) | Peter Harmer |
+| | 26-01-2027 | Do self-modifications generalize? | [Sparks of Weight-Space Programming: LLMs Can Natively Read & Write Neural Network Weights](https://rikiyat.github.io/blog/weight-space-programming/) | Zhanyu Chen |
 | | | **Risks of self-improvement** | | |
 | 12 | 02-02-2027 | When self-improvement goes wrong | [Your Agent May Misevolve: Emergent Risks in Self-evolving LLM Agents](https://arxiv.org/abs/2509.26354) | Luis Cihlar |
 {: .seminar-schedule}
